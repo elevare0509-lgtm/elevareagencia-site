@@ -33,16 +33,17 @@ const solucoes = [
   },
 ];
 
-const IA_WHATSAPP =
-  "IA no WhatsApp 24h respondendo dúvidas sobre pacotes, preços e disponibilidade";
-
 const planos = [
   {
     nome: "Essencial",
     destaque: false,
     mensal: "R$ 397",
     setup: "R$ 397",
-    inclui: [IA_WHATSAPP],
+    inclui: [
+      "IA no WhatsApp 24h para tirar dúvidas",
+      "Qualificação de lead",
+      "Aviso para você com o resumo do lead",
+    ],
   },
   {
     nome: "Profissional",
@@ -50,11 +51,11 @@ const planos = [
     mensal: "R$ 497",
     setup: "R$ 697",
     inclui: [
-      IA_WHATSAPP,
-      "Qualificação de lead",
-      "Follow-up automático",
+      "Tudo do Essencial",
+      "Envio da sua proposta em PDF",
       "Agendamento no Google Calendar",
-      "Dashboard em tempo real",
+      "Follow-up automático",
+      "Painel de acompanhamento",
       "Tom de voz personalizado",
     ],
   },
@@ -64,11 +65,7 @@ const planos = [
     mensal: "R$ 697",
     setup: "R$ 997",
     inclui: [
-      "Qualificação de lead",
-      "Follow-up automático",
-      "Agendamento no Google Calendar",
-      "Dashboard em tempo real",
-      "Tom de voz personalizado",
+      "Tudo do Profissional",
       "Reunião mensal de performance",
     ],
   },
@@ -129,7 +126,7 @@ export default function Home() {
               O que o seu agente faz por você
             </h2>
             <p className="text-navy/60 mt-3 text-base max-w-xl mx-auto">
-              A Elevare cria agentes de inteligência artificial que respondem seus clientes no WhatsApp na hora, enviam pacotes e valores, agendam visitas e só te chamam quando realmente precisam de você.
+              A Elevare cria agentes de inteligência artificial que respondem seus clientes no WhatsApp na hora, tiram dúvidas, qualificam os contatos e só te chamam quando realmente precisam de você.
             </p>
           </div>
 

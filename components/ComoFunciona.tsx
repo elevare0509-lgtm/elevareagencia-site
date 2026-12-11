@@ -4,7 +4,7 @@ const passos = [
   {
     Icon: MessageCircle,
     title: "Entendemos seu negócio",
-    desc: "Mapeamos seus pacotes, valores, capacidade, datas disponíveis e as perguntas mais frequentes.",
+    desc: "Mapeamos seus pacotes, valores, capacidade, regras de atendimento e as perguntas mais frequentes.",
   },
   {
     Icon: Settings,

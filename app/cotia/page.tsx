@@ -75,7 +75,7 @@ const recursos = [
   {
     Icon: Zap,
     title: "Responde na hora",
-    desc: "Orçamento pedido às 23h de sábado é respondido em segundos, com pacote e valor.",
+    desc: "Orçamento pedido às 23h de sábado é respondido em segundos, e o contato já chega qualificado para você.",
   },
   {
     Icon: CalendarCheck,
@@ -168,8 +168,7 @@ export default function Cotia() {
             <p className="text-navy/60 mt-4 text-base max-w-2xl mx-auto leading-relaxed">
               Atendemos fornecedores de eventos em Cotia, Granja Viana, Carapicuíba, Itapevi,
               Vargem Grande Paulista e toda a região oeste de São Paulo. Nosso agente com
-              inteligência artificial entende as perguntas dos seus clientes, envia pacotes e
-              valores, faz follow-up com quem pediu orçamento e sumiu, e te avisa só quando
+              inteligência artificial entende as perguntas dos seus clientes, tira dúvidas com as informações do seu negócio, faz follow-up com quem pediu orçamento e sumiu, e te avisa só quando
               precisa da sua atenção.
             </p>
           </div>
@@ -292,7 +291,7 @@ export default function Cotia() {
             Atende eventos em Cotia e região?
           </h2>
           <p className="text-navy/70 text-base mb-8">
-            Te mostramos como o agente ficaria no seu WhatsApp, com os seus pacotes e valores.
+            Te mostramos como o agente ficaria no seu WhatsApp, com as informações do seu negócio.
           </p>
           <a
             href={WA}
