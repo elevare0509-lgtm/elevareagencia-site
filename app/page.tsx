@@ -96,8 +96,8 @@ export default function Home() {
             <span className="text-gold font-bold">demorar pra responder.</span>
           </h1>
           <p className="text-offwhite/80 font-medium text-base md:text-lg text-center max-w-[640px] leading-relaxed">
-            Um agente de IA no seu WhatsApp que responde, envia orçamento e agenda visitas dos seus
-            clientes, 24 horas por dia, todos os dias. Você só entra quando o cliente está pronto pra fechar.
+            Um agente de IA no seu WhatsApp que atende e qualifica seus clientes 24h por dia. Você só entra
+            quando ele está pronto pra fechar.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 mt-2">
             <a
@@ -116,45 +116,6 @@ export default function Home() {
             </a>
           </div>
         </div>
-      </section>
-
-      {/* ── SEÇÃO 1B — A DOR ── */}
-      <section className="px-6 pb-20">
-          <div
-            className="max-w-3xl mx-auto rounded-3xl bg-offwhite shadow-2xl shadow-black/30 px-8 md:px-14 py-12 flex flex-col gap-10"
-          >
-            {/* Gancho */}
-            <div className="flex flex-col items-center gap-3 text-center">
-              <span className="text-[#9C7A2E] text-[10px] tracking-[0.25em] uppercase font-semibold">
-                A realidade de todo negócio de eventos
-              </span>
-              <p className="text-navy text-2xl md:text-3xl font-bold leading-snug max-w-lg">
-                Enquanto você toca um evento,{" "}
-                <span className="text-[#9C7A2E]">quantos orçamentos ficam sem resposta?</span>
-              </p>
-            </div>
-
-            {/* Dores */}
-            <div className="flex flex-col gap-3 max-w-lg mx-auto w-full">
-              {[
-                "Clientes pedindo orçamento e você não consegue responder porque está tocando um evento",
-                "Quando responde, já passou horas e o cliente fechou a data com seu concorrente",
-                "Noite e fim de semana sem atendimento = justo quando o cliente está pesquisando",
-              ].map((dor, i) => (
-                <div key={i} className="flex items-start gap-3">
-                  <span className="text-red-400 text-base shrink-0 mt-0.5">✕</span>
-                  <p className="text-navy/70 text-sm leading-relaxed">{dor}</p>
-                </div>
-              ))}
-            </div>
-
-            {/* Fechamento */}
-            <div className="flex flex-col items-center gap-4 text-center">
-              <p className="text-[#9C7A2E] font-semibold text-sm md:text-base">
-                Cada orçamento sem resposta é uma data que fecha com o concorrente.
-              </p>
-            </div>
-          </div>
       </section>
 
       {/* ── SEÇÃO 2 — SOLUÇÕES ── */}
